@@ -1,5 +1,93 @@
 # Change Log
 
+## 2.24.0
+
+### Minor Changes
+
+- [#18030](https://github.com/medusajs/medusa/pull/18030) [`db8de99`](https://github.com/medusajs/medusa/commit/db8de990b6870aa0b3b1dec081cfe44fe9b6002b) Thanks [@peterlgh7](https://github.com/peterlgh7)! - fix(medusa,auth,types,js-sdk,dashboard): harden MFA against old tokens, attempt-limit resets and code reuse. Token refresh and session creation read the MFA state from the database, an MFA challenge only accepts the token of the login that created it and rejects one issued before a password update before checking its code, failed code checks are counted per auth identity, a TOTP code is accepted only once, and replacing recovery codes requires a current MFA code (the first set is returned when a factor is enabled)
+
+### Patch Changes
+
+- [#18153](https://github.com/medusajs/medusa/pull/18153) [`a42495c`](https://github.com/medusajs/medusa/commit/a42495cbfac9a9032a96c067afc18aad322c70c8) Thanks [@olivermrbl](https://github.com/olivermrbl)! - fix(bundler,medusa): harden static resource reader and embedded file checks
+
+- [#18009](https://github.com/medusajs/medusa/pull/18009) [`868f5ff`](https://github.com/medusajs/medusa/commit/868f5ff1c94f7d122334eca03684650dc46f96aa) Thanks [@shahednasser](https://github.com/shahednasser)! - fix(telemetry,framework,medusa,create-medusa-app): fix install crash as root, hang without DATABASE_URL, and wrong db:setup default database name
+
+- [#18191](https://github.com/medusajs/medusa/pull/18191) [`cdddf6e`](https://github.com/medusajs/medusa/commit/cdddf6eb215225ddaa5ba5b297ea3194135054db) Thanks [@olivermrbl](https://github.com/olivermrbl)! - fix(medusa,framework): keep backend HMR dev server alive on recoverable syntax and import errors instead of crash-looping
+
+- [#18190](https://github.com/medusajs/medusa/pull/18190) [`eb6874e`](https://github.com/medusajs/medusa/commit/eb6874ecd4f034a8cf08caf2e1fd295501a19120) Thanks [@olivermrbl](https://github.com/olivermrbl)! - fix(medusa): reload routes, workflows, subscribers, and jobs that import from a hot-reloaded custom module
+
+- [#18167](https://github.com/medusajs/medusa/pull/18167) [`faa67a3`](https://github.com/medusajs/medusa/commit/faa67a3f254bba0f50b3dba5e1758c5b8306d4d4) Thanks [@olivermrbl](https://github.com/olivermrbl)! - fix(medusa,framework,cli): make backend HMR reload helper importers, batch reloads, hot-swap routes in place, and transpile faster in HMR mode
+
+- [#18164](https://github.com/medusajs/medusa/pull/18164) [`6ba21d2`](https://github.com/medusajs/medusa/commit/6ba21d2d59acb90d0e94cb0de6327867ecd5ec87) Thanks [@olivermrbl](https://github.com/olivermrbl)! - fix(medusa): reload the API once per backend HMR change, instead of once for every route file the change affects
+
+- [#18177](https://github.com/medusajs/medusa/pull/18177) [`23c2cab`](https://github.com/medusajs/medusa/commit/23c2cab96cd375d5e0589b5ec8df187b077e0e32) Thanks [@olivermrbl](https://github.com/olivermrbl)! - feat(medusa): add dev-only GET /__hmr status endpoint, concise batch reload logs, and clearer HMR failure diagnostics
+
+- [#18163](https://github.com/medusajs/medusa/pull/18163) [`e91ea0d`](https://github.com/medusajs/medusa/commit/e91ea0db413ef63fc6f695bbfac3f7cd06be35f2) Thanks [@olivermrbl](https://github.com/olivermrbl)! - fix(medusa): match backend HMR resource folders by path segment, so they're found on Windows
+
+- [#18184](https://github.com/medusajs/medusa/pull/18184) [`4cfe96a`](https://github.com/medusajs/medusa/commit/4cfe96ac37245a5ccdae9258ef7688e6343d694e) Thanks [@NicolasGorga](https://github.com/NicolasGorga)! - feat(medusa): allow promotion rules to target individual customers via `customer.id`
+
+- Updated dependencies [[`e2e021f`](https://github.com/medusajs/medusa/commit/e2e021fa43b28df08ae8329fd06b25e6a4553f6b), [`a42495c`](https://github.com/medusajs/medusa/commit/a42495cbfac9a9032a96c067afc18aad322c70c8), [`9a30311`](https://github.com/medusajs/medusa/commit/9a303116f854a9f7cc056a262979b19c24514540), [`8f182e9`](https://github.com/medusajs/medusa/commit/8f182e9af10a78ab1ed2ec9b3694ab51c981da9d), [`6f10096`](https://github.com/medusajs/medusa/commit/6f1009668857e595a5d476d2137e07dabe26d4ec), [`9740f13`](https://github.com/medusajs/medusa/commit/9740f13866cbb663ea3063c8997917ea6a1fae3c), [`4b745ab`](https://github.com/medusajs/medusa/commit/4b745ab6e5a7f122cbbf615a02b55783bbf1436f), [`504f16e`](https://github.com/medusajs/medusa/commit/504f16e3259b845e9169c6a47822e40b18f70b93), [`868f5ff`](https://github.com/medusajs/medusa/commit/868f5ff1c94f7d122334eca03684650dc46f96aa), [`cdddf6e`](https://github.com/medusajs/medusa/commit/cdddf6eb215225ddaa5ba5b297ea3194135054db), [`faa67a3`](https://github.com/medusajs/medusa/commit/faa67a3f254bba0f50b3dba5e1758c5b8306d4d4), [`db8de99`](https://github.com/medusajs/medusa/commit/db8de990b6870aa0b3b1dec081cfe44fe9b6002b), [`f3d5606`](https://github.com/medusajs/medusa/commit/f3d5606e1913720219ac1c0d8cbf151763ffe78b), [`4459b7d`](https://github.com/medusajs/medusa/commit/4459b7dfc838ecc7a56304286ad3057a0dd7fc40), [`ccb098b`](https://github.com/medusajs/medusa/commit/ccb098bb6606fb46cf9f0c5ac46797f52ffca1ed), [`ce0c4a9`](https://github.com/medusajs/medusa/commit/ce0c4a999ee5654658d4f19ae2afbaa2dfbe149a), [`05d3fd9`](https://github.com/medusajs/medusa/commit/05d3fd902d14ce08f0aeef3acdf819df1d3471da), [`86a8608`](https://github.com/medusajs/medusa/commit/86a86085341d79cdc6c99d1c13c5a46f313dd8ca)]:
+  - @medusajs/bundler@2.24.0
+  - @medusajs/caching-redis@2.24.0
+  - @medusajs/core-flows@2.24.0
+  - @medusajs/file-local@2.24.0
+  - @medusajs/locking@2.24.0
+  - @medusajs/telemetry@2.24.0
+  - @medusajs/framework@2.24.0
+  - @medusajs/auth@2.24.0
+  - @medusajs/workflow-engine-redis@2.24.0
+  - @medusajs/search-postgres@2.24.0
+  - @medusajs/payment-stripe@2.24.0
+  - @medusajs/event-bus-redis@2.24.0
+  - @medusajs/admin-bundler@2.24.0
+  - @medusajs/cloud@2.24.0
+  - @medusajs/draft-order@2.24.0
+  - @medusajs/analytics@2.24.0
+  - @medusajs/api-key@2.24.0
+  - @medusajs/audit@2.24.0
+  - @medusajs/cache-inmemory@2.24.0
+  - @medusajs/cache-redis@2.24.0
+  - @medusajs/caching@2.24.0
+  - @medusajs/cart@2.24.0
+  - @medusajs/currency@2.24.0
+  - @medusajs/customer@2.24.0
+  - @medusajs/event-bus-local@2.24.0
+  - @medusajs/file@2.24.0
+  - @medusajs/fulfillment@2.24.0
+  - @medusajs/index@2.24.0
+  - @medusajs/inventory@2.24.0
+  - @medusajs/link-modules@2.24.0
+  - @medusajs/notification@2.24.0
+  - @medusajs/order@2.24.0
+  - @medusajs/payment@2.24.0
+  - @medusajs/pricing@2.24.0
+  - @medusajs/product@2.24.0
+  - @medusajs/promotion@2.24.0
+  - @medusajs/analytics-local@2.24.0
+  - @medusajs/analytics-posthog@2.24.0
+  - @medusajs/auth-emailpass@2.24.0
+  - @medusajs/auth-github@2.24.0
+  - @medusajs/auth-google@2.24.0
+  - @medusajs/auth-oidc@2.24.0
+  - @medusajs/file-s3@2.24.0
+  - @medusajs/fulfillment-manual@2.24.0
+  - @medusajs/locking-postgres@2.24.0
+  - @medusajs/locking-redis@2.24.0
+  - @medusajs/notification-local@2.24.0
+  - @medusajs/notification-sendgrid@2.24.0
+  - @medusajs/payment-adyen@2.24.0
+  - @medusajs/rbac@2.24.0
+  - @medusajs/region@2.24.0
+  - @medusajs/sales-channel@2.24.0
+  - @medusajs/search@2.24.0
+  - @medusajs/settings@2.24.0
+  - @medusajs/stock-location@2.24.0
+  - @medusajs/store@2.24.0
+  - @medusajs/tax@2.24.0
+  - @medusajs/translation@2.24.0
+  - @medusajs/user@2.24.0
+  - @medusajs/workflow-engine-inmemory@2.24.0
+
 ## 2.23.2
 
 ### Patch Changes

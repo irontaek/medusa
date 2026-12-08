@@ -1,5 +1,29 @@
 # @medusajs/framework
 
+## 2.24.0
+
+### Patch Changes
+
+- [#18009](https://github.com/medusajs/medusa/pull/18009) [`868f5ff`](https://github.com/medusajs/medusa/commit/868f5ff1c94f7d122334eca03684650dc46f96aa) Thanks [@shahednasser](https://github.com/shahednasser)! - fix(telemetry,framework,medusa,create-medusa-app): fix install crash as root, hang without DATABASE_URL, and wrong db:setup default database name
+
+- [#18191](https://github.com/medusajs/medusa/pull/18191) [`cdddf6e`](https://github.com/medusajs/medusa/commit/cdddf6eb215225ddaa5ba5b297ea3194135054db) Thanks [@olivermrbl](https://github.com/olivermrbl)! - fix(medusa,framework): keep backend HMR dev server alive on recoverable syntax and import errors instead of crash-looping
+
+- [#18167](https://github.com/medusajs/medusa/pull/18167) [`faa67a3`](https://github.com/medusajs/medusa/commit/faa67a3f254bba0f50b3dba5e1758c5b8306d4d4) Thanks [@olivermrbl](https://github.com/olivermrbl)! - fix(medusa,framework,cli): make backend HMR reload helper importers, batch reloads, hot-swap routes in place, and transpile faster in HMR mode
+
+- [#17988](https://github.com/medusajs/medusa/pull/17988) [`f3d5606`](https://github.com/medusajs/medusa/commit/f3d5606e1913720219ac1c0d8cbf151763ffe78b) Thanks [@olivermrbl](https://github.com/olivermrbl)! - chore(framework): stop logging when a resource folder has nothing to load
+
+- [#18072](https://github.com/medusajs/medusa/pull/18072) [`4459b7d`](https://github.com/medusajs/medusa/commit/4459b7dfc838ecc7a56304286ad3057a0dd7fc40) Thanks [@shahednasser](https://github.com/shahednasser)! - fix(framework): redact query values in HTTP request logs
+
+- Updated dependencies [[`9740f13`](https://github.com/medusajs/medusa/commit/9740f13866cbb663ea3063c8997917ea6a1fae3c), [`93dc694`](https://github.com/medusajs/medusa/commit/93dc6941c0392b27e731c6a86eb031f6b505a435), [`868f5ff`](https://github.com/medusajs/medusa/commit/868f5ff1c94f7d122334eca03684650dc46f96aa), [`faa67a3`](https://github.com/medusajs/medusa/commit/faa67a3f254bba0f50b3dba5e1758c5b8306d4d4), [`db8de99`](https://github.com/medusajs/medusa/commit/db8de990b6870aa0b3b1dec081cfe44fe9b6002b), [`86a8608`](https://github.com/medusajs/medusa/commit/86a86085341d79cdc6c99d1c13c5a46f313dd8ca)]:
+  - @medusajs/modules-sdk@2.24.0
+  - @medusajs/utils@2.24.0
+  - @medusajs/telemetry@2.24.0
+  - @medusajs/cli@2.24.0
+  - @medusajs/types@2.24.0
+  - @medusajs/workflows-sdk@2.24.0
+  - @medusajs/orchestration@2.24.0
+  - @medusajs/deps@2.24.0
+
 ## 2.23.2
 
 ### Patch Changes

@@ -1,5 +1,20 @@
 # @medusajs/core-flows
 
+## 2.24.0
+
+### Patch Changes
+
+- [#18093](https://github.com/medusajs/medusa/pull/18093) [`8f182e9`](https://github.com/medusajs/medusa/commit/8f182e9af10a78ab1ed2ec9b3694ab51c981da9d) Thanks [@medusa-os-bot](https://github.com/apps/medusa-os-bot)! - fix(core-flows): don't count a canceled 0-amount payment collection as captured
+
+- [#18183](https://github.com/medusajs/medusa/pull/18183) [`6f10096`](https://github.com/medusajs/medusa/commit/6f1009668857e595a5d476d2137e07dabe26d4ec) Thanks [@NicolasGorga](https://github.com/NicolasGorga)! - feat(core-flows): add afterPromotionsApplied hook to refreshCartItemsWorkflow
+
+- [#17255](https://github.com/medusajs/medusa/pull/17255) [`ccb098b`](https://github.com/medusajs/medusa/commit/ccb098bb6606fb46cf9f0c5ac46797f52ffca1ed) Thanks [@kenny-ish](https://github.com/kenny-ish)! - fix(core-flows): restore the previous prices when updatePriceSetsStep is compensated
+
+- [#18151](https://github.com/medusajs/medusa/pull/18151) [`86a8608`](https://github.com/medusajs/medusa/commit/86a86085341d79cdc6c99d1c13c5a46f313dd8ca) Thanks [@NicolasGorga](https://github.com/NicolasGorga)! - fix(payment-stripe,core-flows): don't delete a payment session whose PaymentIntent succeeded but wasn't refunded, so replacing a session while the succeeded webhook is in flight no longer loses the payment
+
+- Updated dependencies [[`868f5ff`](https://github.com/medusajs/medusa/commit/868f5ff1c94f7d122334eca03684650dc46f96aa), [`cdddf6e`](https://github.com/medusajs/medusa/commit/cdddf6eb215225ddaa5ba5b297ea3194135054db), [`faa67a3`](https://github.com/medusajs/medusa/commit/faa67a3f254bba0f50b3dba5e1758c5b8306d4d4), [`f3d5606`](https://github.com/medusajs/medusa/commit/f3d5606e1913720219ac1c0d8cbf151763ffe78b), [`4459b7d`](https://github.com/medusajs/medusa/commit/4459b7dfc838ecc7a56304286ad3057a0dd7fc40)]:
+  - @medusajs/framework@2.24.0
+
 ## 2.23.2
 
 ### Patch Changes

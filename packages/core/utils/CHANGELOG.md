@@ -1,5 +1,16 @@
 # @medusajs/utils
 
+## 2.24.0
+
+### Patch Changes
+
+- [#18207](https://github.com/medusajs/medusa/pull/18207) [`93dc694`](https://github.com/medusajs/medusa/commit/93dc6941c0392b27e731c6a86eb031f6b505a435) Thanks [@sradevski](https://github.com/sradevski)! - fix(utils): use only the credentials of a Medusa Cloud search endpoint that carries them, so local search works next to local payments
+
+- [#18151](https://github.com/medusajs/medusa/pull/18151) [`86a8608`](https://github.com/medusajs/medusa/commit/86a86085341d79cdc6c99d1c13c5a46f313dd8ca) Thanks [@NicolasGorga](https://github.com/NicolasGorga)! - fix(payment-stripe,core-flows): don't delete a payment session whose PaymentIntent succeeded but wasn't refunded, so replacing a session while the succeeded webhook is in flight no longer loses the payment
+
+- Updated dependencies []:
+  - @medusajs/deps@2.24.0
+
 ## 2.23.2
 
 ### Patch Changes
